@@ -59,7 +59,6 @@ public:
     // get value from cmdline 
     //   --PARMNAME VALUE
     string getStr(string parmName) {
-        int res = -1;
         for (unsigned i = 0; i < options.size(); i++) {
             if (options[i].opt == parmName) {
                 return options[i].value;
