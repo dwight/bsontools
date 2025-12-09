@@ -87,6 +87,7 @@ namespace bsontools {
         class node {
         public:
             node(string s) : fieldName(s) {}
+            virtual ~node() {}
             string fieldName;
             virtual void emit(bsonobjbuilder& b) = 0;
             virtual void print(int) = 0;
