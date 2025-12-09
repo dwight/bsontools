@@ -78,7 +78,7 @@ int main(int argc, char* argv[])
                 cout << '\n';
                 if (!cin.eof() )
                     cout << "\n";
-                txt.empty();
+                txt.clear();
                 continue;
             }
         }
